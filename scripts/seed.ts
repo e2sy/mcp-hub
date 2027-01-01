@@ -841,6 +841,29 @@ const servers: ServerSeed[] = [
     stars: 720,
     featured: false,
     verified: true
+  },
+  {
+    slug: 'thejobsapi',
+    name: 'The Jobs API',
+    description: 'Search job postings by title and city and open the original application link.',
+    longDescription: 'Try a daily sample of 500 US postings without an account. Filter by title or city, then check the employer and application link on a posting. Live searches require an API key and use your plan allowance.',
+    author: '@thejobsapi',
+    repoUrl: 'https://github.com/thejobsapi/mcp-server',
+    homepage: 'https://thejobsapi.com',
+    category: 'api',
+    tags: ['jobs', 'job-search', 'hiring'],
+    installCmd: 'npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp',
+    configJson: JSON.stringify({
+      mcpServers: {
+        thejobsapi: {
+          command: 'npx',
+          args: ['-y', '--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz', 'thejobsapi-mcp']
+        }
+      }
+    }, null, 2),
+    stars: 0,
+    featured: false,
+    verified: true
   }
 ]
 
